@@ -1,9 +1,4 @@
-# Introduction
 
-This is a homework assignment for an AI/ML class from UC Berkeley, 2025.  
-Required Assignment 17.1
-
-Final Jupyter Notebook: https://github.com/dshavoc/aiml-assignment-17.1/blob/master/assignment17_1.ipynb
 
 # Overview
 
